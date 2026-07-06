@@ -1,0 +1,10 @@
+# Add your fragrance photos here
+# Supported formats: .jpg, .jpeg, .png, .webp, .avif
+#
+# File names are used to match metadata automatically.
+# Examples:
+#   sauvage.jpg       → Wild Spirit (Inspired by Dior Sauvage)
+#   aventus.jpg       → Imperial (Inspired by Creed Aventus)
+#   baccarat-rouge.jpg → Crystal Rouge (Inspired by Baccarat Rouge 540)
+#
+# Custom names will get auto-generated titles from the filename.
